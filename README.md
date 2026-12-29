@@ -10,4 +10,4 @@ Este repositório guarda todo o conhecimento do projeto.
 | `posts/` | Uma pasta por post (`001-tema/`), com imagem, fonte editável e legenda |
 | `.claude/skills/` | Skills específicas do projeto |
 
-Os mockups estão em `mockups/` enquanto são gerados e passam para `identidade/`.
+Os mockups em avaliação estão em `identidade/mockups/`.

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>01 · Pauta de balcão — Empreender com IA</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#191a18;--red:#ed4827;--paper:#fff6e2;--blue:#b9d1db}
+body{margin:0;width:1600px;height:1200px;overflow:hidden;background:#efede7;color:var(--ink);font:16px Arial,sans-serif}
+svg{display:block}
+header,main,footer{position:absolute;left:48px;width:1504px}
+header{top:40px;height:103px;display:flex;align-items:center;border-bottom:2px solid;padding-bottom:24px}
+h1{font:normal 68px Georgia;letter-spacing:-4px;margin:0}
+h1 i{color:var(--red);margin-right:32px}
+header p{margin-left:auto;font:23px/1.26 Georgia;width:474px;letter-spacing:-.6px}
+main{top:180px;display:grid;grid-template-columns:356px 400px 268px 400px;justify-content:space-between}
+.label,.kicker{font:bold 13px Arial;text-transform:uppercase;letter-spacing:1.55px;display:flex;justify-content:space-between;align-items:center}
+.label{height:36px;border-top:1px solid}
+.label span{font-weight:normal;letter-spacing:.5px}
+.post{width:400px;height:500px;position:relative;overflow:hidden;background:var(--red);color:var(--ink)}
+.kicker{margin:17px 19px 0;border-bottom:2px solid;padding-bottom:8px;font-size:11px;letter-spacing:1px}
+.post h2{margin:14px 0 0;text-align:center;font:bold 73px/1 Georgia;letter-spacing:-6px;color:var(--paper)}
+.art{position:absolute;bottom:0;width:100%}
+.second{background:var(--paper)}
+.second h2{font-size:48px;line-height:.98;letter-spacing:-3.4px;color:var(--ink);text-align:left;margin:18px 19px}
+.second em{color:#d83618}
+.caption{font:18px/1.39 Arial;letter-spacing:-.22px}
+.caption h3{margin:0 0 20px;font:bold 26px/1.09 Georgia;letter-spacing:-1px}
+.caption p{margin:0 0 17px}
+.caption p:last-child{font-weight:bold;border-top:1px solid;padding-top:15px}
+.sample{margin-top:33px}
+.lockup{display:flex;gap:18px;align-items:center;margin-top:12px}
+.mark{background:var(--red);color:var(--ink);border-radius:50%;display:grid;place-items:center;width:1em;height:1em;font-size:116px;flex-shrink:0}
+.mark:before{content:'iA';font:bold .64em/1 Georgia;letter-spacing:-.09em;padding-right:.09em;transform:translateY(-.04em)}
+.lockup b{font:bold 39px/.95 Georgia;letter-spacing:-2.7px}
+.type{display:flex;align-items:baseline;gap:18px;margin-top:8px;font-size:16px}
+.type strong{font:bold 51px Georgia;letter-spacing:-3px}
+.type+.type{margin-top:2px}
+.type+.type strong{font:bold 36px Arial;letter-spacing:-2px}
+.phone{background:white;border:9px solid #161715;box-shadow:0 0 0 2px #74736e,0 13px 22px #201e1624;border-radius:49px;height:758px;overflow:hidden;color:#101110;position:relative}
+.status,.nav,.stats,.row,.tabs,.dock{display:flex;align-items:center;justify-content:space-between}
+.status{height:38px;padding:0 24px;font:bold 13px Arial}
+.status:after{content:'';position:absolute;left:119px;width:100px;height:25px;border-radius:30px;background:black}
+.nav{padding:0 14px;height:40px;font:bold 19px Arial;letter-spacing:-.6px}
+.stats{padding:8px 14px;gap:15px;justify-content:start}
+.stats .mark{font-size:76px}
+.stats b{font-size:16px}
+.stats div+div{font-size:13px;line-height:1.55}
+.bio{padding:2px 14px 10px;font:14px/18px Arial}
+.row{margin:0 14px;gap:6px}
+.row b{background:#eeeef0;text-align:center;border-radius:7px;line-height:30px;font-size:13px;flex:1}
+.high{display:flex;gap:15px;margin:13px 14px 6px;font-size:11px;text-align:center}
+.high b{width:60px}
+.high i{display:grid;place-items:center;margin:0 auto 6px;border-radius:50%;width:48px;height:48px;background:var(--paper);outline:1px solid #ccc;border:2px solid white;font:bold 30px Georgia}
+.high b:nth-child(2) i{background:var(--red)}
+.high b:nth-child(3) i{background:var(--blue)}
+.high b:last-child i{background:var(--ink);color:var(--paper)}
+.tabs{height:35px;justify-content:space-around}
+.tabs:before{content:'';position:absolute;left:0;width:112px;border-bottom:2px solid;margin-top:32px}
+.grid{display:grid;grid-template-columns:repeat(3,112px);grid-auto-rows:102px;gap:1px}
+.grid article{position:relative;overflow:hidden}
+.grid .post{transform:scale(.28);transform-origin:top left;margin-top:-10px}
+.grid .kicker{visibility:hidden}
+.grid .post h2{margin-top:1px}
+.grid .art{bottom:22px}.grid .second .art{bottom:0}
+.tile{padding:8px;font:bold 17px/.99 Georgia;letter-spacing:-.8px;background:var(--blue)}
+.tile small{display:block;font:bold 7px Arial;letter-spacing:.6px;text-transform:uppercase;margin-bottom:6px}
+.tile i{display:block;font:italic bold 27px Georgia;text-align:right}
+.dark{color:var(--paper);background:var(--ink)}
+.red{background:var(--red)}
+.light{background:var(--paper)}
+.dock{height:40px;padding:0 19px}
+.dock .mark{font-size:22px}
+footer{top:988px}
+.colors{display:flex;height:123px;margin-top:5px}
+.colors div{flex:1;display:flex;align-items:end;justify-content:space-between;padding:18px;font:bold 17px Arial}
+.colors code{font:14px monospace}
+</style>
+<body>
+<header><h1><i>01</i>Pauta de balcão</h1><p>Uma revista de negócios em que a pergunta de um cliente vira matéria de capa.</p></header>
+<main>
+<section class="phone" aria-label="Perfil do Instagram">
+<div class="status">9:41<svg width="61" height="14" viewBox="0 0 61 14"><path d="M1 12V9h3v3zm5 0V7h3v5zm5 0V4h3v8zm5 0V1h3v11zM22 5Q30-2 38 5L30 13Z"/><rect x="41" y="2" width="18" height="10" rx="3" fill="none" stroke="black"/><rect x="43" y="4" width="14" height="6" rx="1"/></svg></div>
+<div class="nav">empreendercomia <svg width="58" height="22" fill="none" stroke="black" stroke-width="2"><rect x="1" y="1" width="20" height="20" rx="6"/><path d="M11 5v12M5 11h12M37 4h20M37 11h20M37 18h20"/></svg></div>
+<div class="stats"><div class="mark"></div><div><b>Empreender com IA</b><br>Educação</div></div>
+<div class="bio">IA para quem toca um pequeno negócio.<br>Exemplos e pedidos prontos para testar.<br>Comece pelo básico ↓</div>
+<div class="row"><b>Editar perfil</b><b>Compartilhar perfil</b></div>
+<div class="high"><b><i>?</i>Comece</b><b><i>“ ”</i>Clientes</b><b><i>↗</i>Vendas</b><b><i>✓</i>Rotina</b></div>
+<div class="tabs"><svg width="20" height="20"><path d="M0 0h6v6H0zm7 0h6v6H7zm7 0h6v6h-6zM0 7h6v6H0zm7 0h6v6H7zm7 0h6v6h-6zM0 14h6v6H0zm7 0h6v6H7zm7 0h6v6h-6z"/></svg>
+<svg width="20" height="20" fill="none" stroke="#555" stroke-width="1.6"><rect x="1" y="1" width="18" height="18" rx="5"/><path d="M1 7h18M5 1l4 6m2-6 4 6M8 10v6l5-3z"/></svg>
+<svg width="20" height="20" fill="none" stroke="#555" stroke-width="1.6"><rect x="1" y="3" width="18" height="16" rx="4"/><circle cx="10" cy="9" r="3"/><path d="M4 19q6-11 12 0"/></svg></div>
+<div class="grid">
+<article></article><article></article>
+<article class="tile"> <small>Atendimento</small>“Tá caro!”<br>E agora?<i>?!</i></article>
+<article class="tile dark"><small>Escrita</small>Um anúncio sem enrolação<i>↗</i></article>
+<article class="tile"><small>Guia</small>Como pedir<br>à IA?<i>Aa</i></article>
+<article class="tile red"><small>Revisão</small>A IA errou<br>o preço!<i>R$</i></article>
+<article class="tile light"><small>Clientes</small>Como avisar do atraso?<i>…</i></article>
+<article class="tile dark"><small>Rotina</small>Do áudio<br>à lista<i>✓</i></article>
+<article class="tile"><small>Vitrine</small>Legenda pra foto de hoje<i>✳</i></article>
+</div>
+<div class="dock"><svg width="244" height="22" fill="none" stroke="black" stroke-width="2"><path d="M2 9l9-7 9 7v11h-6v-7H8v7H2ZM81 16l5 5M121 11h12m-6-6v12M181 3l20-1-8 18-3-9zM190 11l11-9"/><circle cx="76" cy="10" r="8"/><rect x="117" y="1" width="20" height="20" rx="6"/></svg><div class="mark"></div></div>
+</section>
+<section>
+<div class="label">Imagem única <span>4:5</span></div>
+<div class="post">
+<div class="kicker">Empreender com IA <span>O básico &nbsp; / &nbsp; 01</span></div>
+<h2>O que é IA?</h2>
+<svg class="art" viewBox="0 0 400 356" aria-label="Loja com uma mensagem de cliente na vitrine">
+<defs><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#191a18"/></pattern></defs>
+<g stroke="#191a18" stroke-width="3" stroke-linejoin="round" fill="#fff6e2">
+<path fill="url(#dots)" stroke="none" d="M67 71H376V356H67z"/>
+<path d="M46 66H354V368H46z"/><path fill="#191a18" d="M60 99H340V356H60Z"/>
+<path fill="#b9d1db" d="M69 135H234V312H69ZM246 135H332V356H246Z"/>
+<path fill="#fff6e2" stroke="none" d="M69 276L166 135H190L69 310ZM89 311L209 136H216L96 311ZM250 301L331 179V209L250 330Z"/>
+<path d="M60 312h178v12H60zm192-43h6v30h-6z"/>
+<path fill="#191a18" d="M47 31H353L381 94V108H19V94Z"/>
+<path d="M47 25H353V39H47z"/>
+<g id="awning"><path d="M47 39H81L60 99H20Z"/><path d="M20 99H60V108a20 20 0 0 1-40 0Z"/></g>
+<path d="M115 39h34l-9 60h-40zM100 99h40v9a20 20 0 0 1-40 0ZM183 39h34l3 60h-40zM180 99h40v9a20 20 0 0 1-40 0ZM251 39h34l15 60h-40zM260 99h40v9a20 20 0 0 1-40 0ZM319 39h34l27 60h-40zM340 99h40v9a20 20 0 0 1-40 0Z"/>
+<path fill="#191a18" d="M60 103h40v5a20 20 0 0 1-40 0ZM140 103h40v5a20 20 0 0 1-40 0ZM220 103h40v5a20 20 0 0 1-40 0ZM300 103h40v5a20 20 0 0 1-40 0Z"/>
+<g transform="rotate(-6 180 212)">
+<path id="bubble" d="M47 161H275a39 39 0 0 1 0 78H128L84 270l9-31H47a39 39 0 0 1 0-78Z" fill="#191a18" transform="translate(5 8)"/>
+<path d="M47 161H275a39 39 0 0 1 0 78H128L84 270l9-31H47a39 39 0 0 1 0-78Z"/>
+<text x="161" y="211" text-anchor="middle" fill="#191a18" stroke="none" font-family="Georgia" font-size="35" font-weight="bold" letter-spacing="-2">Tem pra hoje?</text></g>
+<path stroke-width="5" d="M322 152l12-21m-3 32 25-11m-22 25 24 2"/>
+<path fill="#191a18" d="M279 245h81a28 28 0 0 1 0 56h-8l9 23-37-23h-45a28 28 0 0 1 0-56Z"/>
+<path fill="#ed4827" d="M274 239h81a28 28 0 0 1 0 56h-8l9 23-37-23h-45a28 28 0 0 1 0-56Z"/>
+<path fill="#191a18" d="M286 267a5 5 0 1 0 10 0a5 5 0 1 0-10 0m23 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0m23 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0"/>
+</g></svg></div>
+<div class="sample"><div class="label">Marca</div><div class="lockup"><div class="mark"></div><b>Empreender<br>com IA</b></div></div>
+</section>
+<section><div class="label">Legenda</div><div class="caption">
+<h3>O que é IA e como ela pode te ajudar no balcão?</h3><p>A inteligência artificial (IA) usa padrões aprendidos com exemplos. Num chat, ela pode criar um texto a partir do que você pede.</p><p>Chegou um “Tem pra hoje?” bem na hora do almoço? Teste este pedido: “Escreva uma resposta simpática em duas frases. Hoje esgotou, mas aceito encomendas para amanhã.”</p><p>Você também pode pedir um rascunho de anúncio ou uma tabela com os pedidos do dia. Confira tudo antes de usar. A IA pode errar, e quem vai explicar o prazo ao cliente é você.</p><p>Qual pergunta você já cansou de responder no seu negócio?</p>
+</div></section>
+<section>
+<div class="label">Carrossel <span>Slide 01 &nbsp; / &nbsp; 4:5</span></div>
+<div class="post second">
+<div class="kicker">Empreender com IA <span>Rotina &nbsp; / &nbsp; 02</span></div>
+<h2>Como organizar<br>seus pedidos<br><em>com IA?</em></h2>
+<svg class="art" viewBox="0 0 400 279" aria-label="Bloco com uma lista de encomendas e lápis vermelho">
+<g stroke="#191a18" stroke-width="3" stroke-linejoin="round">
+<g transform="translate(40 43) rotate(-8)">
+<rect x="12" y="13" width="246" height="299" fill="#191a18"/>
+<rect width="246" height="299" fill="#b9d1db"/>
+<path d="M8 8H238V290H8Z" fill="#fff6e2"/>
+<path stroke-width="1" d="M22 73H224M22 115H224M22 157H224M22 199H224M22 241H224"/>
+<path id="rings" stroke-linecap="round" stroke-width="7" d="M23-6V17M48-6V17M73-6V17M98-6V17M123-6V17M148-6V17M173-6V17M198-6V17M223-6V17"/>
+<g fill="#191a18" stroke="none" font-family="Georgia" font-style="italic" font-size="21">
+<text x="22" y="58" font-weight="bold" font-style="normal" font-size="24">Encomendas</text>
+<text x="58" y="103">Bolo de fubá</text><text x="58" y="145">Pão de mel</text><text x="58" y="187">Bolo de milho</text>
+</g>
+<path stroke-width="2" fill="none" d="M23 87h17v17H23zM23 129h17v17H23zM23 171h17v17H23zM23 213h17v17H23z"/>
+<path d="M21 91l10 10 18-22M21 133l10 10 18-22" stroke="#ed4827" stroke-width="5" fill="none"/>
+</g>
+<g transform="translate(342 9) rotate(34)">
+<path d="M7 8h36v218l-18 50-18-50Z" fill="#191a18"/>
+<path d="M0 5Q0 0 6 0H30Q36 0 36 5V217L18 267 0 217Z" fill="#ed4827"/>
+<path d="M0 217l12-6 12 6 12-6-18 56Z" fill="#fff6e2"/>
+<path d="M12 251h12l-6 16Z" fill="#191a18"/>
+<path d="M12 211V44M24 217V44" fill="none"/>
+<path fill="#b9d1db" d="M0 24h36v21H0zM0 34h36"/>
+</g></g>
+<circle cx="358" cy="239" r="25" fill="#191a18"/><path stroke="#fff6e2" stroke-width="2.5" fill="none" d="M346 239h23m-10-10 10 10-10 10"/>
+</svg></div>
+<div class="sample"><div class="label">Tipografia</div>
+<div class="type"><strong>Georgia</strong> Manchetes</div>
+<div class="type"><strong>Arial</strong> Legendas e seções</div></div>
+</section>
+</main>
+<footer><div class="label">Paleta de cores <span>Empreender com IA &nbsp; / &nbsp; 01</span></div>
+<div class="colors"><div class="red">Vermelho<code>#ED4827</code></div><div class="dark">Tinta<code>#191A18</code></div><div class="light">Papel<code>#FFF6E2</code></div><div style="background:var(--blue)">Azul<code>#B9D1DB</code></div></div></footer>
+<script>
+document.querySelectorAll('.grid article:empty').forEach((cell,i)=>{
+ const copy=document.querySelectorAll('section > .post')[i].cloneNode(true);
+ copy.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
+ cell.append(copy);
+});
+</script>
+</body></html>

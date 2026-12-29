@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>05 · Na lata — Empreender com IA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700;800;900&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#131311;--red:#FF542D;--pink:#FFBDD5;--milk:#FFF9ED}
+body{margin:0;width:1600px;height:1200px;overflow:hidden;background:#efeee9;color:var(--ink);font:500 16px 'DM Sans',Arial,sans-serif;padding:0 46px}
+svg{display:block}
+header,footer,.row,.tag,.stats,.actions,.stories,.tabs,.swatches,.nav{display:flex;align-items:center}
+header{height:150px;border-bottom:2px solid;gap:26px}
+.display,h1{font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400}
+h1{font-size:82px;letter-spacing:-3px;margin:0;text-transform:uppercase}
+.num{background:var(--red);font-size:46px;width:83px;height:83px;display:grid;place-items:center;border-radius:50%;transform:rotate(-9deg)}
+.concept{font-size:21px;line-height:1.25;letter-spacing:-.6px;margin-left:20px;border-left:1px solid #aeada6;padding-left:34px}
+.meta{margin-left:auto;text-align:right;font-size:21px;font-weight:800;letter-spacing:-.8px}
+small,.tag{font:700 13px 'Courier New',monospace;text-transform:uppercase;letter-spacing:1.1px}
+.meta small{display:block;margin-top:8px}
+main{height:793px;display:grid;grid-template-columns:350px 400px 320px 360px;justify-content:space-between}
+.tag{height:70px;gap:10px}
+.tag:before{content:'';width:9px;height:9px;background:var(--red);border-radius:50%}
+.phone{height:694px;background:white;border:8px solid;border-radius:47px;overflow:hidden;box-shadow:0 12px 20px #0001;font:14px Arial,sans-serif}
+.row{justify-content:space-between}
+.status{padding:9px 23px 4px;font-size:12px;position:relative}
+.status:after{content:'';position:absolute;left:124px;top:6px;width:86px;height:21px;background:black;border-radius:40px}
+.handle{padding:9px 16px 6px;font-size:18px}
+.stats{padding:5px 15px;justify-content:space-between;text-align:center;font-size:12px}
+.stats b{display:block;font-size:16px}
+.avatar{background:var(--red);border-radius:50%;width:74px;padding:8px}
+.bio{padding:3px 14px;font-size:12.5px;line-height:15px}
+.actions{gap:5px;padding:7px 13px}
+.actions b{background:#eeeef0;text-align:center;width:50%;border-radius:7px;padding:7px;font-size:13px}
+.stories{padding:4px 19px;justify-content:space-between;text-align:center;font-size:11px}
+.stories svg{width:48px;height:48px;border-radius:50%;padding:11px;margin:0 auto 5px;outline:1px solid #ccc;border:2px solid white}
+.tabs,.nav{justify-content:space-around;height:34px}
+.tabs svg,.nav svg{width:20px;height:20px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.tile{min-width:0;height:89px;display:flex;justify-content:center;flex-direction:column;padding:7px;position:relative}
+.tile:after{content:'✳';position:absolute;right:5px;bottom:2px;font-size:13px}
+.dark{color:var(--milk);background:var(--ink)}
+.red{background:var(--red)}.pink{background:var(--pink)}.milk{background:var(--milk)}
+.nav{height:33px}
+.art{width:100%;font-family:Anton,Impact,'Arial Narrow',sans-serif;fill:currentColor}
+.post{position:relative}
+.note{border-top:1px solid #aaa99f;margin-top:22px;padding-top:14px;font-size:16px;line-height:1.38}
+.note b{font-size:20px;letter-spacing:-.7px;display:block;margin-bottom:6px}
+.caption{padding:0 5px}
+.author{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;border-bottom:1px solid #c6c5bd;padding-bottom:15px}
+.author .avatar{width:40px;padding:4px}
+.caption p{font-size:17px;line-height:1.34;letter-spacing:-.24px;margin:15px 0}
+.caption p:first-of-type{font-size:21px;line-height:1.1;font-weight:800;letter-spacing:-.7px}
+.caption .quote{border-left:4px solid var(--red);padding-left:13px;font-weight:700}
+footer{border-top:2px solid;height:244px;align-items:flex-start;justify-content:space-between}
+.lock{gap:16px;justify-content:flex-start;font-weight:900;font-size:29px;letter-spacing:-1.6px;line-height:.98}
+.lock svg{width:115px}
+.swatches{gap:8px}
+.swatches div{width:115px;height:102px;display:flex;align-items:flex-end;padding:10px;font:bold 14px monospace}
+.type{width:522px}
+.sample{font-size:56px;line-height:1.2}
+.type p{font-size:19px;margin:10px 0}
+</style>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="logo" viewBox="0 0 100 100">
+<path fill="#131311" d="M5 38Q5 8 35 8H65Q95 8 95 38V49Q95 79 65 79H56L26 96L30 79Q5 76 5 49Z"/>
+<g fill="#FFF9ED"><ellipse cx="36" cy="43" rx="12" ry="19"/><ellipse cx="65" cy="43" rx="12" ry="19"/></g>
+<g fill="#131311"><ellipse cx="41" cy="46" rx="6" ry="10"/><ellipse cx="70" cy="46" rx="6" ry="10"/></g>
+</symbol>
+<symbol id="cover" viewBox="0 0 400 500">
+<rect width="400" height="500" fill="#FF542D"/>
+<g text-anchor="middle" x="200" font-size="99" letter-spacing="-2">
+<text x="200" y="106" textLength="359" lengthAdjust="spacingAndGlyphs">IA É SÓ PRA</text>
+<text x="200" y="205" textLength="359" lengthAdjust="spacingAndGlyphs">EMPRESA</text>
+<text x="200" y="304" textLength="359" lengthAdjust="spacingAndGlyphs">GRANDE?</text>
+</g>
+<path d="M20 473H380" stroke="currentColor" stroke-width="4"/>
+<path d="M113 370H287V473H113Z"/>
+<g fill="#FFF9ED"><ellipse cx="177" cy="431" rx="20" ry="30"/><ellipse cx="223" cy="431" rx="20" ry="30"/></g>
+<ellipse cx="183" cy="421" rx="10" ry="15"/><ellipse cx="229" cy="421" rx="10" ry="15"/>
+<g stroke="currentColor" stroke-width="4" stroke-linejoin="round">
+<path d="M100 369L124 330H276L300 369Q300 399 260 383Q240 398 220 383Q200 398 180 383Q160 398 140 383Q100 399 100 369"/>
+<path fill="#FFBDD5" d="M100 369L124 330H154L140 369Q140 407 100 384ZM180 369L185 330H215L220 369Q220 407 180 384ZM260 369L246 330H276L300 369Q300 407 260 384Z"/>
+</g>
+<path d="M77 392L43 378M86 368L61 340M321 390L357 376M314 366L339 338" stroke="currentColor" stroke-width="7"/>
+</symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M12 3L21 12L12 21"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 20L5 16A9 9 0 1 1 9 20Z"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7H20L21 21H3ZM8 10V6A4 4 0 0 1 16 6V10"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 0V24M0 12H24M4 4L20 20M4 20L20 4"/></symbol>
+</defs></svg>
+<header><div class="num display">05</div><h1>Na lata</h1><div class="concept">Uma pergunta gigante leva a IA<br>pro balcão do pequeno negócio.</div><div class="meta">Empreender com IA<small>Identidade visual / Instagram</small></div></header>
+<main>
+<section><div class="tag">Perfil</div>
+<div class="phone">
+<div class="row status"><b>9:41</b><svg width="58" height="13" viewBox="0 0 58 13"><path d="M0 12V9H3V12M4 12V7H7V12M8 12V4H11V12M12 12V1H15V12M19 4Q27 -2 35 4L27 12Z"/><rect x="39" y="2" width="17" height="10" rx="3"/></svg></div>
+<div class="row handle"><b>‹</b><b>empreendercomia</b><b>···</b></div>
+<div class="stats"><svg class="avatar" viewBox="0 0 100 100"><use href="#logo"/></svg><div><b>9</b>publicações</div><div><b>0</b>seguidores</div><div><b>0</b>seguindo</div></div>
+<div class="bio"><b>Empreender com IA</b><br>Inteligência artificial pra quem toca o próprio negócio.<br>Exemplos pra testar no balcão e no celular.</div>
+<div class="actions"><b style="background:#2368ef;color:white">Seguir</b><b>Mensagem</b></div>
+<div class="stories" id="stories"></div>
+<div class="tabs"><svg viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2"><path d="M2 2H22V22H2ZM9 2V22M15 2V22M2 9H22M2 15H22"/></svg><svg viewBox="0 0 24 24" stroke="gray" fill="none" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M10 8L16 12L10 16Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21Q12 6 20 21Z"/></svg></div>
+<div class="grid" id="grid"></div>
+<div class="nav" style="fill:none;stroke:black;stroke-width:2"><svg viewBox="0 0 24 24"><path d="M2 10L12 2L22 10V22H2Z"/></svg><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="8"/><path d="M16 16L22 22"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M12 6V18M6 12H18"/></svg><svg><use href="#chat"/></svg><svg style="stroke:none;background:var(--red);border-radius:50%"><use href="#logo"/></svg></div>
+</div></section>
+<section><div class="tag">01 / Imagem única</div>
+<svg class="art" viewBox="0 0 400 500"><use href="#cover"/></svg>
+<div class="note"><b>O que é IA?</b>A lojinha olha pra pergunta. Na legenda, uma encomenda de bolo mostra como começar.</div>
+</section>
+<section class="caption"><div class="tag">Legenda</div>
+<div class="author"><svg class="avatar" viewBox="0 0 100 100"><use href="#logo"/></svg>empreendercomia</div>
+<p>A IA também cabe na sua lojinha.</p>
+<p>Inteligência artificial (IA) é uma tecnologia que reconhece padrões em exemplos. Uma IA de texto usa esses padrões e o que você escreve pra gerar uma resposta.</p>
+<p>Você pode pedir um rascunho de anúncio, organizar pedidos em uma tabela ou preparar uma resposta pra um cliente. Experimente escrever assim…</p>
+<p class="quote">“Vendo bolos por encomenda. Escreva uma mensagem curta pra confirmar um bolo de cenoura pra sábado. Pergunte o horário da retirada.”</p>
+<p>Antes de enviar, confira os detalhes. A IA pode inventar até uma cobertura que você nem vende. No seu negócio, qual pergunta de cliente você já responde de olhos fechados?</p>
+</section>
+<section><div class="tag">02 / Carrossel · Slide 2 de 4</div>
+<svg class="art dark" viewBox="0 0 400 500">
+<g font-family="Arial,sans-serif" font-weight="bold" font-size="16"><text x="21" y="34">PEDIDOS EM DIA</text><text x="328" y="34">02 / 04</text></g>
+<path d="M22 49H378" stroke="currentColor"/>
+<text font-size="86" x="19" y="141" textLength="359" lengthAdjust="spacingAndGlyphs">SEPARE POR</text>
+<text fill="#FFBDD5" font-size="99" x="19" y="245" textLength="359" lengthAdjust="spacingAndGlyphs">PRAZO.</text>
+<g transform="rotate(-4 200 360)">
+<path fill="#FFF9ED" d="M40 278H360V441L340 431L320 441L300 431L280 441L260 431L240 441L220 431L200 441L180 431L160 441L140 431L120 441L100 431L80 441L60 431L40 441Z"/>
+<g fill="#131311"><text x="61" y="310" font-family="monospace" font-size="16" font-weight="bold">PEÇA ASSIM À IA</text>
+<path d="M60 323H340" stroke="#131311" stroke-dasharray="5 4"/>
+<text font-family="DM Sans,Arial,sans-serif" font-size="21" font-weight="700" x="60" y="351">“Ordene os pedidos pela<tspan x="60" dy="26">data de entrega. Deixe os</tspan><tspan x="60" dy="26">sem data no fim da lista.”</tspan></text></g>
+<path d="M155 272H241" stroke="#FF542D" stroke-width="24" transform="rotate(8 198 272)"/>
+</g>
+<use href="#arrow" x="332" y="448" width="46" height="46" stroke="#FF542D" stroke-width="2" fill="none"/>
+</svg>
+<div class="note"><b>Qual pedido vai primeiro?</b>Depois de listar as encomendas sem dados pessoais, você pede à IA que organize as entregas e confere a ordem.</div>
+</section>
+</main>
+<footer>
+<section><div class="tag">Marca</div><div class="row lock"><svg viewBox="0 0 100 100"><use href="#logo"/></svg><div>Empreender<br>com IA</div></div></section>
+<section><div class="tag">Paleta</div><div class="swatches"><div class="red">#FF542D</div><div class="dark">#131311</div><div class="pink">#FFBDD5</div><div class="milk">#FFF9ED</div></div></section>
+<section class="type"><div class="tag">Tipografia</div><div class="display sample">ANTON <span style="color:var(--red)">Aa 123 ?!</span></div><p><b>DM Sans</b> &nbsp; Regular e Bold para textos e legendas</p></section>
+</footer>
+<script>
+const highlights=['Comece','Clientes','Pedidos','Ideias']
+document.querySelector('#stories').innerHTML=highlights.map((name,i)=>`<div><svg class="${['red','pink','dark','red'][i]}" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><use href="#${['arrow','chat','bag','star'][i]}"/></svg>${name}</div>`).join('')
+const posts=[
+['pink','PREÇO SEM','ENROLAÇÃO'],
+['dark','O QUE A IA','INVENTOU?'],
+['red','ANÚNCIO','DE BAIRRO'],
+['dark','CADÊ MEU','PEDIDO?'],
+['milk','A LOJA','ABRE HOJE?'],
+['pink','FOTO BOA,','E A LEGENDA?'],
+['red','CLIENTE','COM PRESSA'],
+['dark','QUAL PEDIDO','VAI PRIMEIRO?']]
+document.querySelector('#grid').innerHTML=posts.map(([color,a,b])=>`<div class="tile ${color}"><svg class="art" viewBox="0 0 100 58" font-size="25"><text y="25" textLength="97" lengthAdjust="spacingAndGlyphs">${a}</text><text y="52" textLength="97" lengthAdjust="spacingAndGlyphs">${b}</text></svg></div>`).join('')+'<svg class="art red" viewBox="0 0 400 500" style="height:89px"><use href="#cover"/></svg>'
+</script>
+</html>

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>04 · Papel de balcão — Empreender com IA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,800&family=Nunito+Sans:wght@500;700;800;900&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#203C35;--red:#BF412A;--sun:#F6BC47;--mint:#A9C9AC;--paper:#FFF4DC;--serif:Fraunces,Georgia,serif;--hand:Caveat,'Bradley Hand','Trebuchet MS',sans-serif}
+body{margin:0;width:1600px;height:1200px;overflow:hidden;color:var(--ink);background:#eee5d3 radial-gradient(#8f795831 .95px,transparent 1px) 0 0/19px 19px;font:500 18px 'Nunito Sans','Trebuchet MS',sans-serif;position:relative}
+svg{display:block;width:100%;height:100%}
+.defs{position:absolute;width:0;height:0}
+header,footer,.row{display:flex;align-items:center}
+header{position:absolute;inset:30px 51px auto;height:110px;border-bottom:2px solid;padding-bottom:18px;gap:24px}
+.num{width:89px;height:78px;background:var(--red);clip-path:polygon(5% 7%,98% 0,95% 94%,0 99%);display:grid;place-items:center;color:var(--paper);font:700 56px var(--hand);transform:rotate(-6deg)}
+h1{font:800 62px/1 var(--serif);letter-spacing:-3px;margin:0}
+header p{width:565px;font-size:21px;line-height:1.28;margin-left:auto}
+.star{width:68px;height:68px;transform:rotate(12deg)}
+.label,footer{font-weight:900;font-size:14px;letter-spacing:1.8px;text-transform:uppercase}
+.label{display:flex;align-items:center;gap:10px;height:28px}
+.label:before{content:'';width:10px;height:10px;background:var(--red);border-radius:49% 56% 44% 60%}
+main{position:absolute;top:169px;left:50px;display:grid;grid-template-columns:400px 390px 267px 390px;column-gap:0;width:1500px;justify-content:space-between}
+.phone,.art,.copy{margin-top:18px}
+.phone{height:862px;background:white;border:10px solid #222823;border-radius:49px;box-shadow:0 2px 0 2px #777568,6px 12px 22px #563d2726;color:#171c1a;font:14px Arial,sans-serif;overflow:hidden;position:relative}
+.status{height:39px;padding:0 23px;font-weight:bold;justify-content:space-between;position:relative}
+.status:after{content:'';position:absolute;left:135px;width:110px;background:#171916;height:24px;border-radius:30px}
+.status svg{width:66px;height:16px}
+.account{padding:0 16px;height:44px;font-size:18px;font-weight:bold;justify-content:space-between}
+.account svg,.tabs svg,.nav svg{width:24px;height:24px}
+.profile{gap:16px;padding:9px 16px 8px}
+.avatar{width:79px;height:79px;background:var(--sun);border-radius:50%;padding:5px}
+.profile b{font-size:17px}
+.profile small{display:block;margin-top:6px;color:#666;font-size:14px}
+.bio{padding:0 16px;line-height:19px}
+.buttons{margin:12px 15px;gap:6px}
+.buttons div{background:#eeeef0;text-align:center;padding:8px 0;font-weight:bold;flex:1;border-radius:8px}
+.buttons div:first-child{background:#3764dd;color:white}
+.stories{justify-content:space-around;margin:10px 6px 6px;font-size:12px;text-align:center}
+.stories svg{width:52px;height:52px;background:var(--paper);padding:10px;border-radius:50%;margin:0 auto 6px;outline:1px solid #ccc;border:2px solid white}
+.stories div:nth-child(even) svg{background:var(--mint)}
+.tabs,.nav{height:40px;justify-content:space-around}
+.tabs{background:linear-gradient(black,black) bottom left/33% 2px no-repeat;color:#777}
+.tabs svg:first-child{color:black}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{height:124px;text-align:center;position:relative;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:3px;font:800 17px/1.03 var(--serif);letter-spacing:-.4px;background:var(--paper)}
+.tile svg{width:84px;height:59px}
+.tile .mini{width:49px;height:49px;margin-top:5px}
+.dark{color:var(--paper);background:var(--ink)}
+.red{color:var(--paper);background:var(--red)}
+.sun{background:var(--sun)}
+.mint{background:var(--mint)}
+.nav{height:42px}
+.bar{margin:auto;width:125px;border-radius:5px;height:5px;background:black}
+.art{width:390px;height:487.5px;position:relative;box-shadow:2px 6px 12px #50352023;overflow:hidden}
+.one{background:var(--paper)}
+h2{font:800 66px/1 var(--serif);letter-spacing:-3.8px;text-align:center;position:relative;margin:27px 0 0}
+.error{width:278px;margin:10px auto 0;background:var(--red);transform:rotate(-4deg);font:700 32px/1.33 var(--hand);color:var(--paper);text-align:center;clip-path:polygon(0 6%,24% 3%,26% 6%,100% 0,98% 49%,100% 95%,70% 98%,68% 96%,0 100%,2% 60%)}
+.scene{position:absolute;bottom:0;height:335px}
+.copy{font-size:17px;line-height:1.27}
+.copy p{margin:0 0 13px}
+.copy b{font-weight:900}
+.copy p:first-child{font-size:20px;line-height:1.18}
+.copy p:last-child{font-weight:900;color:var(--red)}
+.two h2{text-align:left;margin:29px 0 0 25px;font-size:49px;line-height:1;letter-spacing:-2px}
+.two h2 span{color:var(--sun)}
+.note{background:var(--paper);color:var(--ink);transform:rotate(-4deg);position:absolute;left:20px;top:209px;width:202px;padding:23px 14px 18px;font-size:18px;line-height:25px;font-weight:800;box-shadow:3px 6px 1px #0002;background-image:repeating-linear-gradient(transparent 0 24px,#8ab4bc66 24px 25px);background-position:0 -4px}
+.note:before,.sheet:before{content:'';position:absolute;width:105px;background:#f8cc70cb;height:29px;left:50px;top:-15px;transform:rotate(9deg);clip-path:polygon(1% 0,99% 0,96% 28%,100% 52%,97% 74%,100% 100%,0 100%,3% 70%,0 38%)}
+.two .scene{width:185px;height:254px;right:-5px;bottom:11px;transform:rotate(9deg)}
+.page{position:absolute;right:19px;top:18px;font:bold 15px Arial;color:var(--paper)}
+.scribble{position:absolute;top:168px;left:224px;width:113px;height:63px}
+.sheet{position:absolute;left:470px;top:789px;width:1080px;height:292px;display:grid;grid-template-columns:34% 34% auto;padding:36px 0 28px;background:#fff9e9;box-shadow:1px 5px 12px #4e361119}
+.sheet:before{left:471px;transform:rotate(-4deg);width:143px;height:35px}
+.sheet section{padding:0 26px}
+.sheet section+section{border-left:1.5px dashed #203c3560}
+.brand{text-align:center;font:800 34px/.96 var(--serif);letter-spacing:-1.6px}
+.brand svg{height:123px;margin:6px auto 3px}
+.brand em{font:700 38px/.9 var(--hand);color:var(--red)}
+.colors{display:flex;gap:14px 19px;flex-wrap:wrap;margin-top:22px}
+.colors div{font:bold 13px monospace;text-align:center}
+.colors i{display:block;height:56px;width:79px;border-radius:50% 43% 48% 42%;margin:0 auto 6px;transform:rotate(-5deg);border:1px solid #44250015}
+.types{margin-top:18px;font:800 42px/1.18 var(--serif);letter-spacing:-1px}
+.types div{font:700 42px/1.2 var(--hand);color:var(--red)}
+.types p{font:700 23px/1.2 'Nunito Sans',Arial,sans-serif;letter-spacing:0;margin:13px 0}
+footer{position:absolute;bottom:29px;left:50px;width:1500px;border-top:1.5px solid;padding-top:18px;justify-content:space-between}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.13;mix-blend-mode:multiply}
+</style>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+<filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/></filter>
+<filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence baseFrequency=".065" numOctaves="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3"/></filter>
+<symbol id="shop" viewBox="0 0 120 110">
+<g stroke="#203C35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#FFF4DC" d="M17 39l86-2-2 60-82 2z"/>
+<path fill="#BF412A" d="M24 13l72-2 16 31q-1 20-21 8-11 13-21 0-10 14-21 1-12 13-21 0-17 10-20-8z"/>
+<path fill="#FFF4DC" d="M39 13L28 50q10 13 21 1l4-38zm30 0 1 37q10 13 21 0L82 12z"/>
+<path fill="none" d="M42 67v6m36-7v6M51 79q9 12 19-1"/>
+<path stroke="#BF412A" stroke-width="6" d="M31 78l6-1m46-1h6"/>
+</g></symbol>
+<symbol id="spark" viewBox="0 0 60 60"><path d="M29 5l1 49M5 30l49-2M11 12l38 35m-39 3L49 9" stroke="#BF412A" fill="none" stroke-width="7" stroke-linecap="round"/></symbol>
+<symbol id="chat" viewBox="0 0 60 60"><path d="M7 11Q28 4 53 11L52 41 34 43 20 55V44L6 42Z" fill="#FFF4DC" stroke="#203C35" stroke-width="4"/><path d="M16 22l27-1M17 32h17" stroke="#BF412A" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="list" viewBox="0 0 60 60"><g transform="rotate(7 30 30)" stroke-width="4" stroke="#203C35" stroke-linecap="round"><path fill="#FFF4DC" d="M10 8h40v47H10z"/><path d="M24 6h12M19 23h21M19 33h14M19 43h19"/><path stroke="#BF412A" d="M23 7h14" stroke-width="8"/></g></symbol>
+<symbol id="heart" viewBox="0 0 60 60"><path fill="#BF412A" d="M30 54Q-7 30 9 13Q18 4 30 19Q45 0 54 17Q62 32 30 54"/></symbol>
+<symbol id="bread" viewBox="0 0 180 250">
+<g filter="url(#rough)">
+<path d="M51 176Q-8 42 21 23Q59-7 85 168" fill="#d47a30"/>
+<path d="M78 173Q41 4 89 4Q136 1 112 173" fill="#F6BC47"/>
+<path d="M89 167Q103 24 150 35Q193 49 121 179" fill="#e7953b"/>
+<path d="M18 57l23-18M26 85l26-20M69 45l31-19M73 80l32-22m26 6 22 17m-31 6 21 15" stroke="#FFF4DC" stroke-width="8" stroke-linecap="round"/>
+<path fill="#FFF4DC" d="M13 109l19 8 15-10 16 9 15-10 16 10 20-11 13 9 24-10-14 129-102 5z"/>
+<path fill="#BF412A" d="M23 154l123-6-5 53-112 6zM17 128l132-5-1 7-129 5zm14 89 108-7-1 7-105 7z"/>
+</g>
+<path d="M56 169v6m50-9v7m-37 8q12 18 25-2" stroke="#FFF4DC" stroke-width="5" stroke-linecap="round" fill="none"/>
+</symbol>
+<symbol id="turtle" viewBox="0 0 390 335">
+<g filter="url(#rough)">
+<path fill="#A9C9AC" d="M-5 268l26 2 31-6 28 4 51-6 43 2 31-3 28 2 65-10 33 4 59-7 11 99H-5Z"/>
+<path fill="#203C35" opacity=".27" d="M47 292q146-30 297-5-127 19-297 5"/>
+<g transform="rotate(-9 137 120)">
+<path fill="#D68A48" d="M81 61h111v86H81z"/>
+<path fill="#F6BC47" d="M81 62l27-19 108 2-24 18z"/>
+<path fill="#B96736" d="M192 63l24-18 1 77-25 25z"/>
+<path fill="#fff1bc" d="M128 62l23-18h18l-22 19v27l-10-6-9 5z"/>
+<path fill="#FFF4DC" d="M93 95h51v26H93z"/>
+<path d="M100 104h33m-32 8h20" stroke="#203C35" stroke-width="3"/>
+</g>
+<path fill="#46795C" d="M106 224l-9 51q18 11 41 2l4-45m43 2 5 41 39-2q3-14-12-15l-1-35"/>
+<path fill="#84B388" d="M54 227l-24-9q7 29 49 36l-21 25q8 17 36 10l26-32 47 4 12 33q23 3 39-6-1-11-18-14l-2-20q72-6 88-56 79 1 73-43-4-46-68-42-49 5-47 60l-20 19z"/>
+<path fill="#203C35" d="M45 231q15-113 105-108 80-3 95 96-85 28-200 12"/>
+<path fill="#F6BC47" d="M62 214q3-26 20-46l29 14-9 33zm32-56q28-24 61-21l8 24-42 12zm78-18q30 8 45 39l-29 5-13-24zm-48 46 43-14 12 19-7 21-55 3zm72 9 25-4 8 20-43 1z"/>
+<path fill="#BF412A" d="M41 222q92 6 202-12l6 17q-79 22-211 10zM243 139q-8-50 47-49 31 1 40 27l38 1q14 15-125 21"/>
+<path fill="#FFF4DC" d="M257 126q-2-22 22-27-13 9-12 26z"/>
+<ellipse cx="288" cy="177" rx="14" ry="8" fill="#e47752"/>
+</g>
+<g fill="none" stroke="#203C35" stroke-width="4" stroke-linecap="round">
+<path d="M303 151v9m34-11v8m-23 13q10 14 21-2M16 176l35-5m-24 19 14-2M34 99l21 8m-5-29 12 13M363 143l13-8m-10 18h14"/>
+<path d="M31 310l44-3m182-3 74-5m-29 14 18-2" stroke-width="3"/>
+</g></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M2 10L12 2l10 8v12h-7v-8H9v8H2Z" fill="currentColor"/></symbol>
+<symbol id="video" viewBox="0 0 24 24"><g stroke="currentColor" fill="none" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M3 8h18M7 2l4 6m3-6 4 6"/></g><path fill="currentColor" d="M10 11v8l6-4Z"/></symbol>
+</defs></svg>
+<header><div class="num">04</div><h1>Papel de balcão</h1><svg class="star"><use href="#spark"/></svg><p>Recortes, rabiscos e bichos de papel explicam a IA com o humor de uma conversa no balcão.</p></header>
+<main>
+<section><div class="label">Perfil no Instagram</div>
+<div class="phone">
+<div class="row status">9:41<svg viewBox="0 0 66 16"><path d="M1 14v-4h3v4zm5 0V7h3v7zm5 0V4h3v10zm5 0V1h3v13zM22 5q9-8 18 0l-9 10zM43 2h20v12H43zm21 4h2v5h-2z"/></svg></div>
+<div class="row account"><svg viewBox="0 0 24 24"><path d="M2 12h20M12 2v20" stroke="black" stroke-width="2"/></svg>empreendercomia⌄<svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20" stroke="black" stroke-width="2"/></svg></div>
+<div class="row profile"><div class="avatar"><svg><use href="#shop"/></svg></div><div><b>Empreender com IA</b><small>Educação</small></div></div>
+<div class="bio">IA para quem toca o próprio negócio.<br>Atendimento, anúncios e pedidos.<br>Comece pelos exemplos ↓</div>
+<div class="row buttons"><div>Seguir</div><div>Mensagem</div></div>
+<div class="row stories"><div><svg><use href="#shop"/></svg>Comece</div><div><svg><use href="#chat"/></svg>Clientes</div><div><svg><use href="#spark"/></svg>Anúncios</div><div><svg><use href="#list"/></svg>Pedidos</div><div><svg><use href="#heart"/></svg>Dicas</div></div>
+<div class="row tabs"><svg viewBox="0 0 24 24"><path stroke="currentColor" fill="none" stroke-width="1.8" d="M2 2h20v20H2zM9 2v20m6-20v20M2 9h20M2 15h20"/></svg><svg><use href="#video"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5h7l3-3 3 3h7v17H2Zm5 15q5-10 10 0"/><circle cx="12" cy="11" r="3"/></svg></div>
+<div class="grid">
+<div class="tile">O que é IA?<span style="font: bold 12px Arial;color:var(--red)">Erro: não revisar</span><svg><use href="#turtle"/></svg></div>
+<div class="tile dark">Um anúncio<br>com a sua cara<svg><use href="#bread"/></svg></div>
+<div class="tile sun"><svg class="mini"><use href="#chat"/></svg>Quanto<br>custa?</div>
+<div class="tile mint">Pedidos<br>em ordem<svg class="mini"><use href="#list"/></svg></div>
+<div class="tile"><svg class="mini"><use href="#heart"/></svg>Um obrigado<br>mais pessoal</div>
+<div class="tile red">Como avisar<br>que atrasou<svg class="mini"><use href="#chat"/></svg></div>
+<div class="tile dark"><svg class="mini"><use href="#list"/></svg>Orçamento<br>sem mistério</div>
+<div class="tile">Ideias para<br>a vitrine<svg class="mini"><use href="#shop"/></svg></div>
+<div class="tile mint"><svg class="mini"><use href="#spark"/></svg>Seu primeiro<br>pedido à IA</div>
+</div>
+<div class="row nav"><svg><use href="#home"/></svg><svg><use href="#video"/></svg><svg viewBox="0 0 24 24"><path d="M2 4l20-2-8 20-4-10zM10 12L22 2" fill="none" stroke="black" stroke-width="2"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2"><circle cx="10" cy="10" r="8"/><path d="M16 16l6 6"/></svg><svg><use href="#shop"/></svg></div><div class="bar"></div>
+</div></section>
+<section><div class="label">01 &nbsp; Imagem única</div>
+<div class="art one"><h2>O que é IA?</h2><div class="error">Erro: não revisar</div>
+<svg class="scene" viewBox="0 0 390 335"><use href="#turtle"/>
+<g transform="rotate(4 295 48)"><path fill="#203C35" d="M224 16Q295 1 378 9L375 70 336 71 316 91 318 72 225 79Z"/><text x="301" y="35" text-anchor="middle" fill="#fff4dc" style="font:900 19px 'Nunito Sans',Arial,sans-serif">Entrego em<tspan x="301" dy="23">5 minutos!</tspan></text></g></svg></div></section>
+<section><div class="label">Legenda</div><div class="copy">
+<p><b>A IA prometeu entrega em cinco minutos. E agora?</b></p>
+<p>IA é inteligência artificial. A IA generativa usa padrões que aprendeu com exemplos para criar conteúdo a partir do seu pedido.</p>
+<p>Você pode pedir à IA que escreva um anúncio, organize pedidos por data ou responda a um cliente. Se ela inventar um prazo, quem corre é você. 🐢</p>
+<p>Tente assim: “Avise com simpatia que vou conferir o prazo e já retorno.” Leia a resposta antes de enviar.</p>
+<p>No seu negócio, qual pergunta de cliente você já sabe de cor?</p>
+</div></section>
+<section><div class="label">02 &nbsp; Carrossel de anúncios</div>
+<div class="art two dark"><div class="page">2 / 4</div><h2>Um anúncio<br>com a <span>sua cara</span></h2>
+<svg class="scribble" viewBox="0 0 113 63"><path d="M104 52C90-5 48-10 54 16S99 10 10 27M23 13L9 27l20 7" stroke="#FFF4DC" fill="none" stroke-width="3" stroke-linecap="round"/></svg>
+<div class="note">“Anuncie o pão de milho que sai às 16h. Fale como um vizinho e convide o cliente a reservar o dele.”</div>
+<svg class="scene"><use href="#bread"/></svg></div></section>
+</main>
+<div class="sheet">
+<section><div class="label">Marca</div><div class="brand"><svg><use href="#shop"/></svg>Empreender<br><em>com IA</em></div></section>
+<section><div class="label">Paleta</div><div class="colors">
+<div><i style="background:var(--ink)"></i>#203C35</div><div><i style="background:var(--red)"></i>#BF412A</div><div><i style="background:var(--sun)"></i>#F6BC47</div><div><i style="background:var(--mint)"></i>#A9C9AC</div><div><i style="background:var(--paper)"></i>#FFF4DC</div></div></section>
+<section><div class="label">Tipografia</div><div class="types">Fraunces<div>Caveat</div><p>Nunito Sans</p></div></section>
+</div>
+<footer><span>Empreender com IA</span><span>Identidade visual &nbsp; / &nbsp; Instagram</span><span>04 &nbsp; · &nbsp; Papel de balcão</span></footer>
+<svg class="grain"><rect width="100%" height="100%" filter="url(#noise)"/></svg>
+</body></html>

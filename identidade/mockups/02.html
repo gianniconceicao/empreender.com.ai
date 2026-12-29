@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>02 · Arte de Balcão — Empreender com IA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800;1,900&amp;family=Figtree:wght@400;500;600;700;800;900&amp;family=Sriracha&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--g:#083F38;--r:#E63620;--y:#FFCB23;--c:#FFF4D8;--bold:'Barlow Condensed','Arial Narrow',Impact,sans-serif;--hand:Sriracha,'Brush Script MT',cursive}
+body{margin:0;width:1600px;height:1200px;overflow:hidden;background:#F7F1E3;color:var(--g);font:500 18px Figtree,Arial,sans-serif;position:relative}
+svg{display:block;width:100%;height:100%;fill:currentColor}
+header{position:absolute;inset:0 44px auto;height:143px;border-bottom:3px solid;display:flex;align-items:center;gap:26px}
+.num{width:85px;height:85px;background:var(--r);border-radius:50%;color:var(--c);font:italic 900 60px/83px var(--bold);text-align:center;transform:rotate(-7deg)}
+h1{white-space:nowrap;font:italic 900 79px/1 var(--bold);letter-spacing:-2px;margin:0;text-transform:uppercase}
+header p{width:505px;font-size:21px;line-height:1.28;margin-left:12px}
+.stripes{margin-left:auto;width:220px;height:57px;background:repeating-linear-gradient(110deg,var(--r) 0 17px,transparent 17px 26px);transform:skew(-1deg)}
+section{position:absolute;top:174px}
+h2{font:800 16px/20px Figtree,Arial,sans-serif;text-transform:uppercase;letter-spacing:1.7px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+h2:before{content:'';background:var(--r);width:10px;height:10px;border-radius:100%}
+.poster{width:380px;height:475px;box-shadow:0 5px 0 #083f3822}
+.caption{width:302px;left:842px}
+.caption p{margin:0 0 13px;font-size:17px;line-height:1.28;letter-spacing:-.24px}
+.caption p:first-of-type{font-weight:800;font-size:21px;line-height:1.14}
+.phone{height:928px;width:346px;border:9px solid #142D29;border-radius:49px;box-shadow:0 0 0 2px #62736b,0 13px 22px #32280720;background:#fff;color:#161916;overflow:hidden;font:14px Arial,sans-serif}
+.status,.user,.actions,.stats,.tabs,.nav{display:flex;align-items:center;justify-content:space-between}
+.status{height:40px;padding:0 24px;font-weight:bold}
+.status i{width:93px;background:#142D29;height:23px;border-radius:25px;position:absolute;left:126px}
+.user{font:bold 19px Arial;padding:9px 14px 14px}
+.phone svg.icon{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.stats{padding:0 26px 0 14px;gap:11px;text-align:center;font-size:12px}
+.stats strong{display:block;font-size:17px}
+.avatar{width:79px;height:79px}
+.bio{padding:12px 14px 10px;line-height:18px}
+.actions{padding:0 14px;gap:5px}
+.actions b{background:#efefef;width:100%;text-align:center;border-radius:8px;line-height:33px;font-size:13px}
+.actions b:first-child{color:white;background:#3065e9}
+.high{display:flex;justify-content:space-around;padding:17px 8px 13px;text-align:center;font-size:12px}
+.high svg{width:53px;height:53px;border-radius:50%;border:2px solid white;outline:1px solid #ccc;margin:0 auto 6px;padding:10px;color:var(--c);background:var(--g);fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.high div:nth-child(even) svg{background:var(--r)}
+.tabs,.nav{height:42px;justify-content:space-around}
+.tabs span{border-bottom:2px solid;padding:9px 42px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{aspect-ratio:4/5;min-width:0;position:relative}.tile svg{position:absolute;inset:0}
+.nav{height:49px;border-top:1px solid #eee}
+.home{margin:auto;background:#111;width:110px;height:4px;border-radius:10px}
+.brand{top:748px;left:432px;width:1124px;height:400px;border-block:3px solid;display:grid;grid-template-columns:335px 395px 1fr;padding:30px 0}
+.brand article+article{border-left:2px dotted #083f3860;padding-left:34px}
+.logo{width:218px;height:218px;margin:5px 0 8px 36px}
+.word{width:290px;text-align:center;font:italic 900 30px/1 var(--bold);text-transform:uppercase}
+.swatch{display:flex;align-items:center;gap:18px;margin:13px 0;font-weight:800;font-size:18px}
+.swatch svg{height:57px;width:184px}
+.type{font:italic 900 49px/.97 var(--bold);text-transform:uppercase;margin-top:27px}
+.sample{font:400 36px/1.1 var(--hand);color:var(--r);margin-top:22px}
+.copy{font-size:23px;margin-top:22px;font-weight:600}
+small{display:block;font-size:15px;margin-top:7px}
+.ink{stroke:var(--g);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.g{color:var(--g)}.r{color:var(--r)}.y{color:var(--y)}.c{color:var(--c)}
+text{text-anchor:middle;font-family:var(--bold);font-weight:900;font-style:italic}
+.hand{font-family:var(--hand);font-weight:400;font-style:normal}
+.word,.type{white-space:nowrap}
+@supports (font-size-adjust:ch-width .45){.word,.type,h1{font-size-adjust:ch-width .46}}
+</style>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter>
+<g id="paper"><rect width="400" height="500" filter="url(#grain)" opacity=".21" style="mix-blend-mode:multiply"/></g>
+<path id="brush" d="M4 10L32 6 22 4 175 1 161 4 199 3 193 8 200 9 195 17 199 16 195 36 198 35 191 53 150 54 155 56 10 59 22 56 0 57 5 49 1 51 6 36 2 38 7 15 1 18Z"/>
+<path id="rays" d="M0 0L-41 -8 -40 3ZM3 -9L-26 -34 -33 -25ZM2 10L-32 19 -28 28Z"/>
+<path id="star" d="M0 -24Q3 -3 19 0Q3 3 0 24Q-3 3 -19 0Q-3 -3 0 -24"/>
+<g id="ia">
+<path d="M17 3L75 1 72 24 61 25 48 109 60 109 56 133 0 135 3 111 14 110 28 26 14 27Z"/>
+<path fill-rule="evenodd" d="M62 133L115 1 160 0 171 130 134 132 134 108 107 109 99 133ZM117 81L134 80 133 35Z"/>
+</g>
+<path id="question" d="M183 43Q185 -4 234 0Q278 2 266 45C260 67 229 68 227 91L197 92C194 59 232 53 232 36Q234 25 224 26Q214 26 214 43ZM193 103L226 101 222 131 189 133Z"/>
+<g id="title"><use href="#ia"/><use href="#question"/></g>
+<symbol id="logo" viewBox="0 0 240 240">
+<circle cx="120" cy="120" r="120" class="g"/>
+<circle cx="120" cy="120" r="113" fill="none" stroke="#FFCB23" stroke-width="3"/>
+<clipPath id="top"><circle cx="120" cy="120" r="108"/></clipPath>
+<g clip-path="url(#top)">
+<path d="M10 45V0H230V45" class="c"/>
+<g id="stripe"><path class="r" d="M16 0H48V44a16 16 0 0 1-32 0Z"/><path class="c" d="M48 0H80V44a16 16 0 0 1-32 0Z"/></g>
+<use href="#stripe" x="8"/><use href="#stripe" x="72"/><use href="#stripe" x="136"/>
+</g>
+<g transform="translate(40 79) rotate(-4) scale(.91 .84)"><use href="#ia" x="5" y="6" class="r"/><use href="#ia" class="c"/></g>
+<path class="y" d="M62 204Q115 183 181 197Q131 196 80 211L86 205Z"/>
+</symbol>
+<g id="cake" class="ink">
+<path fill="#FFF4D8" d="M-25 2L-32 38Q-70 43 -71 54Q0 68 71 54Q70 43 32 38L25 2Z"/>
+<ellipse cy="1" rx="120" ry="25" fill="#FFF4D8"/>
+<path fill="#FFCB23" d="M-97 -74H97V-6C97 22 -97 22 -97 -6Z"/>
+<path fill="#E63620" d="M-97 -45C-91 -20 91 -20 97 -45V-31C91 -6 -91 -6 -97 -31Z"/>
+<path fill="#FFF4D8" d="M-97 -77C-93 -112 93 -112 97 -77V-54Q83 -28 75 -56Q62 -60 61 -37Q50 -17 40 -42Q39 -55 18 -44Q0 -30 -12 -46Q-30 -55 -36 -36Q-47 -20 -53 -43Q-53 -60 -72 -53Q-86 -41 -97 -59Z"/>
+<path fill="none" stroke-width="3" d="M-87 -77Q-71 -49 80 -69"/>
+<path fill="none" d="M-4 -99Q-2 -133 25 -136"/>
+<circle cx="-5" cy="-98" r="17" fill="#E63620"/><path stroke="#FFF4D8" d="M-14 -101l4 -5"/>
+<path stroke="#E63620" stroke-width="4" d="M-69 -81l12 4M-39 -86l-7 6M24 -79l7 -6M51 -83l9 4M-13 -69l11 -2"/>
+</g>
+<symbol id="first" viewBox="0 0 400 500">
+<rect width="400" height="500" class="y"/>
+<g transform="rotate(-5 200 120)">
+<text x="202" y="64" font-size="68" textLength="209" lengthAdjust="spacingAndGlyphs" class="g">O QUE É</text>
+<use href="#rays" x="85" y="42" class="r"/><use href="#rays" transform="translate(321 42) scale(-1 1)" class="r"/>
+<g transform="translate(51 76) scale(1.13 1.02)">
+<use href="#title" x="6" y="8" class="g"/>
+<use href="#title" stroke="#FFF4D8" stroke-width="5" paint-order="stroke" class="r"/>
+<path d="M22 10L63 8M121 8L151 7M195 25Q207 3 242 9" fill="none" stroke="#ff9970" stroke-width="3"/>
+</g></g>
+<use href="#star" x="44" y="248" class="c"/><use href="#star" x="356" y="339" class="r"/>
+<g transform="translate(179 329) rotate(-12) scale(.93)" class="ink">
+<path d="M-49 10Q-124 0 -99 76M53 22Q105 52 114 -1" fill="none" stroke-width="12"/>
+<rect x="-66" y="-93" width="137" height="204" rx="23" class="g"/>
+<rect x="-66" y="-99" width="129" height="201" rx="22" class="r"/>
+<rect x="-55" y="-75" width="106" height="143" rx="10" class="c"/>
+<path d="M-19 -87H17M-9 85H9"/>
+<g stroke="none" class="g"><ellipse cx="-23" cy="-19" rx="8" ry="17"/><ellipse cx="22" cy="-19" rx="8" ry="17"/>
+<ellipse class="r" cx="-36" cy="5" rx="10" ry="5"/><ellipse class="r" cx="35" cy="5" rx="10" ry="5"/></g>
+<path d="M-26 14Q0 24 26 12Q8 62 -26 14Z" class="g"/>
+<path d="M-9 30Q-3 22 12 30Q4 41 -9 30" class="r" stroke="none"/>
+<path class="c" d="M-123 88Q-137 63 -118 60Q-111 48 -96 54Q-78 49 -78 66Q-62 68 -66 82L-81 101H-117Z"/>
+<path fill="none" d="M-117 61L-113 77M-95 56L-94 75"/>
+</g>
+<g transform="translate(308 256) rotate(9)">
+<path class="c ink" d="M-62 -14Q-61 -46 -23 -48H28Q65 -48 65 -9V9Q65 39 27 39H-9L-43 60L-37 38Q-66 37 -63 5Z"/>
+<use href="#cake" transform="translate(1 8) scale(.38)"/>
+</g>
+<g transform="rotate(-2 200 450)">
+<use href="#brush" transform="translate(7 400) scale(1.93 1.53)" class="g"/>
+<text x="200" y="435" font-size="28" class="hand y">Missão:</text>
+<text x="197" y="474" font-size="44" textLength="325" lengthAdjust="spacingAndGlyphs" class="c">RESPONDER MENSAGENS</text>
+</g><use href="#paper"/>
+</symbol>
+<symbol id="second" viewBox="0 0 400 500">
+<rect width="400" height="500" class="r"/>
+<g transform="rotate(-4 200 90)">
+<text x="200" y="43" class="hand c" font-size="34">Escreva um</text>
+<g font-size="99"><text x="203" y="127" class="g" textLength="341" lengthAdjust="spacingAndGlyphs">ANÚNCIO</text>
+<text x="199" y="121" class="y" textLength="341" lengthAdjust="spacingAndGlyphs">ANÚNCIO</text></g></g>
+<use href="#cake" transform="translate(201 256) scale(.95)"/>
+<use href="#rays" transform="translate(81 209) rotate(9)" class="y"/><use href="#rays" transform="translate(321 200) scale(-1 1)" class="y"/>
+<use href="#star" x="89" y="155" class="c"/><use href="#star" x="334" y="270" class="c"/>
+<use href="#brush" transform="translate(15 323) scale(1.86 2.8)" class="c"/>
+<g transform="rotate(-2 200 326)">
+<rect x="98" y="310" width="204" height="36" rx="3" class="g"/>
+<text x="200" y="337" font-size="26" class="y">PEÇA ASSIM À IA</text></g>
+<g style="font:800 21px Figtree,Arial,sans-serif;text-anchor:middle" class="g">
+<text x="200" y="375" style="font:inherit">“Faça um anúncio curto</text>
+<text x="200" y="402" style="font:inherit">de bolo de coco a R$ 35.</text>
+<text x="200" y="429" style="font:inherit">Avise que a retirada é na loja</text>
+<text x="200" y="456" style="font:inherit">e convide a fazer o pedido.”</text>
+</g><use href="#paper"/>
+</symbol>
+<path id="chat" d="M3 5H21V17H11L6 21V17H3ZM7 10H17M7 13H13"/>
+<path id="meg" d="M3 9H8L20 4V18L8 14H3ZM8 9V14L10 21H6L4 14"/>
+<path id="list" d="M4 3H20V21H4ZM8 8H16M8 12H16M8 16H13"/>
+<path id="sun" d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9Z"/>
+</defs></svg>
+<header><div class="num">02</div><h1>Arte de Balcão</h1><p>O letreiro do comércio de bairro dá uma missão por vez a quem quer usar IA no próprio negócio.</p><div class="stripes"></div></header>
+<section style="left:45px"><h2>Perfil no Instagram</h2>
+<div class="phone">
+<div class="status">9:41<i></i><svg style="width:60px;height:15px" viewBox="0 0 60 15"><path d="M0 13V9H3V13M5 13V7H8V13M10 13V4H13V13M15 13V1H18V13M22 5Q30 -2 38 5L30 14Z"/><rect x="42" y="3" width="17" height="10" rx="2"/></svg></div>
+<div class="user">empreendercomia <span>···</span></div>
+<div class="stats"><svg class="avatar"><use href="#logo"/></svg><div><strong>0</strong>seguidores</div><div><strong>0</strong>seguindo</div></div>
+<div class="bio"><b>Empreender com IA</b><br>IA para quem toca o próprio negócio.<br>Aprenda a atender, anunciar e organizar pedidos com exemplos do dia a dia.</div>
+<div class="actions"><b>Seguir</b><b>Mensagem</b></div>
+<div class="high" id="high"></div>
+<div class="tabs">
+<span><svg class="icon" viewBox="0 0 24 24"><path d="M2 2H22V22H2ZM9 2V22M15 2V22M2 9H22M2 15H22"/></svg></span>
+<svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M2 8H22M7 2L11 8M14 2L18 8M10 12V18L16 15Z"/></svg>
+<svg class="icon" viewBox="0 0 24 24"><path d="M2 5H9L12 2L15 5H22V22H2ZM6 21Q12 11 18 21"/><circle cx="12" cy="11" r="3"/></svg></div>
+<div class="grid" id="grid"><div class="tile"><svg><use href="#first"/></svg></div><div class="tile"><svg><use href="#second"/></svg></div></div>
+<div class="nav">
+<svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M2 10L12 2L22 10V22H15V14H9V22H2Z"/></svg>
+<svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="8"/><path d="M16 16L22 22"/></svg>
+<svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M6 12H18M12 6V18"/></svg>
+<svg class="icon" viewBox="0 0 24 24"><use href="#chat"/></svg><svg style="width:25px;height:25px"><use href="#logo"/></svg></div>
+<div class="home"></div></div></section>
+<section style="left:432px"><h2>01 &nbsp; / &nbsp; Imagem única</h2><svg class="poster" aria-label="O que é IA? Missão: responder mensagens"><use href="#first"/></svg></section>
+<section class="caption"><h2>Legenda</h2>
+<p>O que é IA? Teste com um pedido de bolo.</p>
+<p>A inteligência artificial (IA) generativa aprende padrões em exemplos e pode criar textos a partir do que você pede. Dá pra rascunhar uma resposta, escrever um anúncio ou organizar pedidos em uma lista.</p>
+<p>Seu cliente escreveu “Quero um bolo pra sábado”. Experimente pedir à IA: “Escreva uma resposta simpática e curta. Pergunte o sabor e o número de pessoas. Não confirme a encomenda ainda.”</p>
+<p>Confira o texto antes de enviar. A IA pode inventar detalhes e quem conhece a fila do forno é você. No seu negócio, que mensagem você já sabe de cor de tanto responder?</p>
+</section>
+<section style="left:1176px"><h2>02 &nbsp; / &nbsp; Slide de carrossel</h2><svg class="poster" aria-label="Escreva um anúncio"><use href="#second"/></svg></section>
+<section class="brand">
+<article><h2>Marca</h2><svg class="logo"><use href="#logo"/></svg><div class="word">Empreender com IA</div></article>
+<article id="colors"><h2>Paleta</h2></article>
+<article><h2>Tipografia</h2>
+<div class="type">Tem pra hoje!</div><small>Barlow Condensed · Black Italic</small>
+<div class="sample">É só pedir</div><small>Sriracha · Regular</small>
+<div class="copy">Qual é o seu negócio?</div><small>Figtree · SemiBold</small>
+</article></section>
+<script>
+const icons=['sun','chat','meg','list'];
+icons.forEach((id,i)=>document.getElementById('high').insertAdjacentHTML('beforeend',
+ '<div><svg viewBox="0 0 24 24"><use href="#'+id+'"/></svg>'+['Comece','Atenda','Anuncie','Pedidos'][i]+'</div>'));
+for(const key of ['g','r','y','c']){
+ const hex=getComputedStyle(document.documentElement).getPropertyValue('--'+key);
+ document.getElementById('colors').insertAdjacentHTML('beforeend','<div class="swatch"><svg viewBox="0 0 200 60" class="'+key+'"><use href="#brush" stroke="#083F3820"/></svg>'+hex+'</div>');
+}
+const tiles=[
+ ['g','y','c','ORGANIZE','PEDIDOS','list'],
+ ['r','c','y','COMO DAR','UM PRAZO','chat'],
+ ['c','r','g','REVISE','COM IA','sun'],
+ ['y','g','r','FAÇA UMA','OFERTA','meg'],
+ ['g','c','y','PREÇO NO','DIRECT','chat'],
+ ['y','r','g','LISTA DE','COMPRAS','list'],
+ ['r','y','c','BIO PARA','SUA LOJA','meg']
+];
+tiles.forEach(([bg,a,b,t,u,icon],i)=>{
+ const up=i%2===1;
+ document.getElementById('grid').insertAdjacentHTML('beforeend',`<div class="tile"><svg viewBox="0 0 120 150">
+ <rect class="${bg}" width="120" height="150"/>
+ <g transform="translate(60 ${up?37:112}) rotate(${up?-9:9})">
+ <circle class="${a}" r="29"/><use href="#${icon}" transform="translate(-21 -21) scale(1.75)" class="${bg}" fill="none" style="fill:none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+ <use href="#rays" transform="translate(-33 0) scale(.43)" class="${b}"/><use href="#rays" transform="translate(33 0) scale(-.43 .43)" class="${b}"/></g>
+ <g transform="translate(0 ${up?68:3}) rotate(-5 60 40)" font-size="33">
+ <text x="60" y="34" class="${a}" textLength="103" lengthAdjust="spacingAndGlyphs">${t}</text>
+ <text x="60" y="66" class="${b}" textLength="102" lengthAdjust="spacingAndGlyphs">${u}</text></g></svg></div>`);
+});
+</script></body></html>
