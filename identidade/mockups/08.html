@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>08 · Dúvida &amp; prática — Empreender com IA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#131C30;--red:#ED4827;--blue:#1555F5;--paper:#FFFAEF;--serif:'Source Serif 4',Georgia,serif;--sans:'Source Sans 3',Arial,sans-serif}
+body{margin:0;width:1600px;height:1200px;overflow:hidden;padding:0 48px;background:#F1EFE9;color:var(--ink);font:16px var(--sans)}
+svg{display:block}
+h1,h2,h3,p{margin:0}
+header,.label,.kicker,.lockup,.type,.colors div,.order{display:flex;align-items:center;justify-content:space-between}
+header{height:143px;border-bottom:2px solid}
+h1{font:600 73px/1 var(--serif);letter-spacing:-4px}
+h1 span{margin-right:36px;color:var(--red)}
+em{font-style:normal;color:var(--blue)}
+header p{font:600 22px/1.26 var(--serif);letter-spacing:-.6px;width:496px}
+main{margin-top:37px;display:grid;grid-template-columns:356px 400px 276px 400px;gap:24px}
+.label,.kicker,small,.note{font:700 13px/1 var(--sans);text-transform:uppercase;letter-spacing:1.55px}
+.label{height:40px;border-top:1px solid}
+.label span{letter-spacing:.6px;font-weight:400}
+.post{position:relative;width:400px;height:500px;background:var(--paper);overflow:hidden}
+.kicker{margin:0 22px;height:48px;border-bottom:1px solid;letter-spacing:1px;font-size:12px}
+h2{font:700 73px/1 var(--serif);letter-spacing:-5px;text-align:center;margin:15px 0}
+h2 span{color:var(--red)}
+.shop{position:absolute;bottom:0;width:400px}
+.second{background:var(--blue);color:white}
+.second h2{font-size:48px;line-height:1;letter-spacing:-2.6px;text-align:left;margin:20px 22px}
+.sheet{position:absolute;bottom:25px;left:22px;width:356px;background:var(--paper);color:var(--ink);padding:19px 20px 14px}
+.note{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:1px}
+.sheet p{font:600 21px/1.15 var(--serif);letter-spacing:-.65px;margin:12px 0 16px}
+.order{border-top:1px solid #131c3050;height:40px;font-size:18px;font-weight:600;justify-content:start;gap:15px}
+.order time{color:var(--blue);font-weight:bold;width:48px}
+.order:after{content:"";margin-left:auto;border:1.5px solid;width:12px;height:12px}
+.caption{font:18px/1.29 var(--sans);letter-spacing:-.25px}
+.caption h3{font:700 26px/1.07 var(--serif);letter-spacing:-1px;margin-bottom:16px}
+.caption p{margin-bottom:14px}
+.caption p:last-child{border-top:1px solid;padding-top:13px;font-weight:700}
+.sample{margin-top:35px}
+.lockup,.type{justify-content:start;gap:19px;margin-top:16px}
+.mark{font-size:116px;width:1em;height:1em;background:var(--blue);border-radius:50%;display:grid;place-items:center;color:white}
+.mark:before{content:'IA';font:700 .56em/1 var(--serif);letter-spacing:-.08em;padding-right:.08em}
+.lockup b{font:700 38px/.99 var(--serif);letter-spacing:-2px}
+.type{font-size:16px;margin-top:12px;justify-content:space-between}
+.type strong{font:700 37px/1.2 var(--serif);letter-spacing:-1.6px}
+.type+.type strong{font:700 29px/1.2 var(--sans);letter-spacing:-1px}
+footer{margin-top:46px}
+.colors{display:grid;grid-template-columns:repeat(4,1fr)}
+.colors div{height:124px;padding:20px;align-items:end;font:bold 19px var(--sans)}
+code{font:15px monospace}
+.red{background:var(--red);color:#101010}
+.blue{background:var(--blue);color:white}
+.dark{background:var(--ink);color:var(--paper)}
+.light{background:var(--paper)}
+.phone{background:white;border:9px solid #161715;box-shadow:0 0 0 2px #74736e,0 13px 22px #201e1624;border-radius:49px;height:758px;overflow:hidden;color:#101110;position:relative}
+.status,.nav,.stats,.row,.tabs,.dock{display:flex;align-items:center;justify-content:space-between}
+.status{height:38px;padding:0 24px;font:bold 13px Arial}
+.status:after{content:'';position:absolute;left:119px;width:100px;height:25px;border-radius:30px;background:black}
+.nav{padding:0 14px;height:40px;font:bold 19px Arial;letter-spacing:-.6px}
+.stats{padding:8px 14px;gap:15px;justify-content:start}
+.stats .mark{font-size:76px}
+.stats b{font-size:16px}
+.stats div+div{font-size:13px;line-height:1.55}
+.bio{padding:2px 14px 10px;font:14px/18px Arial}
+.row{margin:0 14px;gap:6px}
+.row b{background:#eeeef0;text-align:center;border-radius:7px;line-height:30px;font-size:13px;flex:1}
+.high{display:flex;gap:15px;margin:13px 14px 6px;font-size:11px;text-align:center}
+.high b{width:60px}
+.high i{display:grid;place-items:center;margin:0 auto 6px;border-radius:50%;width:48px;height:48px;background:var(--paper);outline:1px solid #ccc;border:2px solid white;font:bold 30px Georgia}
+.tabs{height:35px;justify-content:space-around}
+.tabs:before{content:'';position:absolute;left:0;width:112px;border-bottom:2px solid;margin-top:32px}
+.dock{height:40px;padding:0 19px}
+.dock .mark{font-size:22px}
+
+.phone{font-family:Arial,sans-serif}
+.high i{color:var(--blue);background:#edf2ff}
+.high svg,.tile svg,.note svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.grid{display:grid;grid-template-columns:repeat(3,112px);grid-template-rows:repeat(3,102px);gap:1px}
+.grid article{position:relative;overflow:hidden}
+.grid .post{transform:scale(.28);transform-origin:top left;margin-top:-5px}
+.grid .second .sheet{bottom:43px;padding:12px 20px}
+.grid .sheet p{font-size:19px}
+.grid .order{height:32px}
+.tile{padding:9px 7px;font:700 16px/1.03 var(--serif);letter-spacing:-.65px}
+.tile small{display:block;font-size:8px;letter-spacing:.65px;margin-bottom:7px}
+.tile svg{position:absolute;right:8px;bottom:7px;width:18px;height:18px}
+.light svg{color:var(--blue)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="play" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M10 8L16 12L10 16Z"/></symbol><symbol id="chat" viewBox="0 0 24 24"><path d="M3 16V7Q3 3 7 3H17Q21 3 21 7V14Q21 18 17 18H9L3 22ZM8 9H16M8 13H13"/></symbol><symbol id="bag" viewBox="0 0 24 24"><path d="M4 8H20L21 21H3ZM8 10V6A4 4 0 0 1 16 6V10"/></symbol><symbol id="pen" viewBox="0 0 24 24"><path d="M3 21L4 15L17 2L22 7L9 20ZM14 5L19 10M4 15L9 20"/></symbol><symbol id="list" viewBox="0 0 24 24"><path d="M3 5L5 7L8 3M11 5H21M3 12L5 14L8 10M11 12H21M3 19L5 21L8 17M11 19H21"/></symbol><symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10H21M8 3V7M16 3V7M8 15H11"/></symbol><symbol id="send" viewBox="0 0 24 24"><path d="M3 9L22 2L15 22L11 13ZM11 13L22 2"/></symbol></defs></svg>
+<header><h1><span>08</span>Dúvida <em>&amp;</em> prática</h1><p>O vermelho chama atenção para a dúvida de quem empreende. O azul mostra o que fazer em seguida.</p></header>
+<main>
+<section class="phone" aria-label="Perfil do Instagram">
+<div class="status">9:41<svg width="61" height="14" viewBox="0 0 61 14"><path d="M1 12V9h3v3zm5 0V7h3v5zm5 0V4h3v8zm5 0V1h3v11zM22 5Q30-2 38 5L30 13Z"/><rect x="41" y="2" width="18" height="10" rx="3" fill="none" stroke="black"/><rect x="43" y="4" width="14" height="6" rx="1"/></svg></div>
+<div class="nav">empreendercomia <svg width="58" height="22" fill="none" stroke="black" stroke-width="2"><rect x="1" y="1" width="20" height="20" rx="6"/><path d="M11 5v12M5 11h12M37 4h20M37 11h20M37 18h20"/></svg></div>
+<div class="stats"><div class="mark"></div><div><b>Empreender com IA</b><br>Educação</div></div>
+<div class="bio">IA para quem toca o próprio negócio.<br>Aprenda a responder clientes, criar anúncios<br>e organizar pedidos com exemplos práticos.</div>
+<div class="row"><b>Editar perfil</b><b>Compartilhar perfil</b></div>
+<div class="high"><b><i><svg><use href="#play"/></svg></i>Comece</b><b><i><svg><use href="#chat"/></svg></i>Clientes</b><b><i><svg><use href="#bag"/></svg></i>Pedidos</b><b><i><svg><use href="#pen"/></svg></i>Anúncios</b></div><div class="tabs"><svg width="20" height="20"><path d="M0 0h6v6H0zm7 0h6v6H7zm7 0h6v6h-6zM0 7h6v6H0zm7 0h6v6H7zm7 0h6v6h-6zM0 14h6v6H0zm7 0h6v6H7zm7 0h6v6h-6z"/></svg>
+<svg width="20" height="20" fill="none" stroke="#555" stroke-width="1.6"><rect x="1" y="1" width="18" height="18" rx="5"/><path d="M1 7h18M5 1l4 6m2-6 4 6M8 10v6l5-3z"/></svg>
+<svg width="20" height="20" fill="none" stroke="#555" stroke-width="1.6"><rect x="1" y="3" width="18" height="16" rx="4"/><circle cx="10" cy="9" r="3"/><path d="M4 19q6-11 12 0"/></svg></div>
+
+<div class="grid">
+<article></article><article></article>
+<article class="tile red"><small>Clientes</small>Como avisar<br>do atraso?<svg><use href="#chat"/></svg></article>
+<article class="tile blue"><small>Vitrine</small>Escreva um<br>anúncio<br>curto<svg><use href="#pen"/></svg></article>
+<article class="tile light"><small>Agenda</small>Planeje sua<br>semana<svg><use href="#cal"/></svg></article>
+<article class="tile blue"><small>Atendimento</small>Confirme a<br>encomenda<svg><use href="#bag"/></svg></article>
+<article class="tile red"><small>Revisão</small>O preço<br>está certo?<svg><use href="#list"/></svg></article>
+<article class="tile blue"><small>Vendas</small>Avise que<br>chegou<br>estoque<svg><use href="#send"/></svg></article>
+<article class="tile light"><small>Rotina</small>Do recado<br>à lista de<br>compras<svg><use href="#list"/></svg></article>
+</div>
+<div class="dock"><svg width="244" height="22" fill="none" stroke="black" stroke-width="2"><path d="M2 9l9-7 9 7v11h-6v-7H8v7H2ZM81 16l5 5M121 11h12m-6-6v12M181 3l20-1-8 18-3-9zM190 11l11-9"/><circle cx="76" cy="10" r="8"/><rect x="117" y="1" width="20" height="20" rx="6"/></svg><div class="mark"></div></div>
+</section><section>
+<div class="label">Imagem única <span>4:5</span></div>
+<div class="post">
+<div class="kicker">Empreender com IA <span>O básico &nbsp; / &nbsp; 01</span></div>
+<h2>O que é IA<span>?</span></h2>
+<svg class="shop" viewBox="0 0 400 346" role="img" aria-label="Confeitaria com toldo vermelho e uma sugestão de resposta em azul sobre a retirada de um bolo">
+<g stroke="#131C30" stroke-width="2.5" fill="#FFFAEF" stroke-linejoin="round">
+<path d="M37 346V54H363V346M51 346V88H349V346" />
+<path fill="#131C30" d="M58 346V96H342V346Z"/>
+<path fill="#FFFAEF" d="M68 106H240V311H68ZM250 106H332V347H250Z"/>
+<path d="M57 304H246V318H57ZM259 240h5v33h-5z"/>
+<path d="M42 8H358L380 72H20Z" fill="#ED4827"/>
+<path stroke="none" d="M77 9H112L100 72H60ZM147 9H182L180 72H140ZM218 9H253L260 72H220ZM288 9H323L340 72H300Z"/>
+<path d="M42 4H358V13H42Z" fill="#ED4827"/>
+<path fill="#ED4827" d="M20 72H380V78a20 20 0 0 1-40 0 20 20 0 0 1-40 0 20 20 0 0 1-40 0 20 20 0 0 1-40 0 20 20 0 0 1-40 0 20 20 0 0 1-40 0 20 20 0 0 1-40 0 20 20 0 0 1-40 0 20 20 0 0 1-40 0Z"/>
+<path d="M60 72h40v6a20 20 0 0 1-40 0ZM140 72h40v6a20 20 0 0 1-40 0ZM220 72h40v6a20 20 0 0 1-40 0ZM300 72h40v6a20 20 0 0 1-40 0Z"/>
+<path d="M94 284H213V290H94ZM147 290V298L130 304H177L160 298V290Z"/>
+<rect x="106" y="248" width="95" height="36" rx="4"/>
+<path d="M106 265H201M106 273H201"/>
+<path d="M106 248Q113 237 120 248Q127 237 134 248Q141 237 148 248Q155 237 162 248Q169 237 176 248Q183 237 190 248Q196 237 201 248V256H106Z"/>
+<circle cx="154" cy="237" r="7" fill="#ED4827"/>
+<path d="M154 233Q154 223 163 222" fill="none"/>
+</g>
+<path fill="#1555F5" d="M108 118H368V211H340V229L317 211H108Z"/>
+<g fill="white" style="font-family:var(--sans)"><text x="126" y="141" font-size="12" font-weight="700" letter-spacing="1.3">RASCUNHO DA IA</text>
+<text x="126" y="169" font-size="22" font-weight="600">Seu bolo fica pronto</text>
+<text x="126" y="194" font-size="22" font-weight="600">hoje às 16h.</text></g>
+</svg></div>
+<div class="sample"><div class="label">Marca</div><div class="lockup"><div class="mark"></div><b>Empreender<br>com <em>IA</em></b></div></div>
+</section>
+<section>
+<div class="label">Legenda</div>
+<div class="caption">
+<h3>Como usar IA para responder a um cliente?</h3>
+<p>IA é a sigla de inteligência artificial. Em um chat, ela usa padrões aprendidos em textos para escrever uma resposta a partir do que você pede.</p>
+<p>Se você está com a mão na massa, experimente pedir “Avise a cliente em uma frase que o bolo fica pronto hoje às 16h”.</p>
+<p>Você também pode pedir um anúncio ou uma lista de pedidos por horário. Confira os detalhes antes de enviar. A IA pode errar.</p>
+<p>No seu negócio, que mensagem você já sabe de cor de tanto escrever?</p>
+</div></section>
+<section>
+<div class="label">Carrossel <span>Slide 02 &nbsp; / &nbsp; 4:5</span></div>
+<div class="post second">
+<div class="kicker">Empreender com IA <span>Pedidos &nbsp; / &nbsp; 02</span></div>
+<h2>Organize as<br>retiradas do dia</h2>
+<div class="sheet">
+<div class="note"><svg><use href="#list"/></svg>Peça assim à IA</div>
+<p>“Coloque as retiradas em ordem de horário. Bolo às 16h, torta às 10h e pudim às 14h.”</p>
+<div class="order"><time>10h</time>Torta</div>
+<div class="order"><time>14h</time>Pudim</div>
+<div class="order"><time>16h</time>Bolo</div>
+</div></div>
+<div class="sample"><div class="label">Tipografia</div>
+<div class="type"><strong>Source Serif 4</strong>Manchetes</div>
+<div class="type"><strong>Source Sans 3</strong>Textos e seções</div></div>
+</section>
+</main>
+<footer><div class="label">Paleta de cores <span>Empreender com IA &nbsp; / &nbsp; 08</span></div>
+<div class="colors">
+<div class="red">Dúvidas<code>#ED4827</code></div>
+<div class="blue">Orientações<code>#1555F5</code></div>
+<div class="dark">Tinta<code>#131C30</code></div>
+<div class="light">Papel<code>#FFFAEF</code></div>
+</div></footer>
+<script>
+const posts = document.querySelectorAll('section > .post');
+document.querySelectorAll('.grid article:empty').forEach((cell,i) => cell.append(posts[i].cloneNode(true)));
+</script>
+</body></html>
